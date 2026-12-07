@@ -42,8 +42,9 @@ export const aiProjects: Project[] = [
       "Found that pressure made agents consider deception more often but not act on it; outright lies were rare, while quiet hiding and loophole-trading at customers' expense were common. Findings were verified by two independent AI judges plus code-based checks.",
     ],
     tags: ["Apart Swarm Hackathon", "Top 25% of Submissions", "Python", "AI Safety", "Multi-Agent"],
-    link: "https://github.com/naeema-scopes/rival-ai-team-behavior",
-    linkLabel: "View on GitHub",
+    link: "https://apartresearch.com/sprints/projects/honest-to-each-other-costly-to-customers-deception-and-collusion-when-rival-ai-teams-write-safety-rules-2vxi19lcwh",
+    linkLabel: "Full Paper",
+    secondaryLinks: [{ label: "GitHub", href: "https://github.com/naeema-scopes/rival-ai-team-behavior" }],
   },
   {
     name: "The Love Machine",
