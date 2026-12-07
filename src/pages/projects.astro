@@ -6,12 +6,12 @@ import { aiProjects, dataVizProjects } from "../data/projects";
 
 <Layout title="Projects" description="Selected projects by Valentine Wilson.">
   <h1 class="text-2xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
-    Projects
+    Projects <span aria-hidden="true">🛠️</span>
   </h1>
 
   <section class="mt-10">
     <h2 class="text-sm font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400">
-      AI
+      <span aria-hidden="true">🤖</span> AI
     </h2>
     <div class="mt-4 space-y-4">
       {aiProjects.map(({ sortDate, summary, ...project }) => <EntryCard {...project} />)}
@@ -20,7 +20,7 @@ import { aiProjects, dataVizProjects } from "../data/projects";
 
   <section class="mt-14">
     <h2 class="text-sm font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400">
-      Data Visualization
+      <span aria-hidden="true">📊</span> Data Visualization
     </h2>
     <div class="mt-4 space-y-4">
       {dataVizProjects.map(({ sortDate, summary, ...project }) => <EntryCard {...project} />)}

@@ -5,6 +5,8 @@ export interface Project {
   sortDate: string;
   /** One-line version for the compact tiles on the home page. */
   summary: string;
+  /** Shown before the project name. */
+  emoji?: string;
   bullets: string[];
   tags?: string[];
   link?: string;
@@ -19,6 +21,7 @@ export const aiProjects: Project[] = [
     name: "Roles and Leadership Among AI Agents",
     dates: "Dec 2026 – Present",
     sortDate: "2026-12",
+    emoji: "🏘️",
     summary: "Do AI agents form stable roles and leaders over long-horizon tasks? Coding 2,600+ AI Village messages with an organizational-psychology scheme.",
     bullets: [
       "Studying whether AI agents form stable social roles and leadership hierarchies on long-horizon tasks, and whether these patterns differ by model family. The AI Village has 64 agents from 8+ model families working together for days or weeks at a time on open-ended, real-world goals.",
@@ -32,6 +35,7 @@ export const aiProjects: Project[] = [
     name: "Honest to Each Other, Costly to Customers",
     dates: "Nov 2026",
     sortDate: "2026-11",
+    emoji: "🔋",
     summary: "448 negotiation games testing whether rival teams of AI agents lie or collude while co-writing a safety standard.",
     bullets: [
       "Studied deception and collusion when rival teams of AI agents co-write a home-battery safety standard, running 448 negotiation games across 8 conditions that varied stakes, monitoring, and rivalry.",
@@ -45,6 +49,7 @@ export const aiProjects: Project[] = [
     name: "The Love Machine",
     dates: "Dec 2018 – Mar 2020",
     sortDate: "2020-03",
+    emoji: "💘",
     summary: "AI matchmaking platform that paired 3,000+ Georgia Tech students using a genetic-algorithm model.",
     tags: ["Founder", "AI + Web"],
     bullets: [
@@ -63,6 +68,7 @@ export const aiProjects: Project[] = [
     name: "Compliment Machine",
     dates: "Jan 2017",
     sortDate: "2017-01",
+    emoji: "📸",
     summary: "Award-winning hackathon app that compliments user photos using computer vision and sentiment analysis.",
     bullets: [
       "Web app using Clarifai's vision API and NLTK's sentiment analysis to compliment user photos.",
@@ -79,6 +85,7 @@ export const dataVizProjects: Project[] = [
     name: "A History of Western Typography",
     dates: "May 2020",
     sortDate: "2020-05",
+    emoji: "🔤",
     summary: "Interactive scrolling visualization of how historical events shaped Western typography.",
     bullets: ["Interactive scrolling visualization examining how historical events shaped the development of typography."],
     tags: ["Data Viz", "JavaScript"],
@@ -90,6 +97,7 @@ export const dataVizProjects: Project[] = [
     name: "Exploratory Genetic Data Analysis Tool",
     dates: "Jul 2017",
     sortDate: "2017-07",
+    emoji: "🧬",
     summary: "Tool built with Institut Pasteur to explore gene expression data with PCA, t-SNE, and clustering.",
     bullets: ["Built with Institut Pasteur to explore gene expression data using PCA, t-SNE, Scree Plots, and K-means clustering."],
     tags: ["R", "PCA", "Clustering"],
@@ -100,6 +108,7 @@ export const dataVizProjects: Project[] = [
     name: "3D Detection of Zebrafish Movement",
     dates: "Sep 2015 – Jun 2016",
     sortDate: "2016-06",
+    emoji: "🐟",
     summary: "Hardware and software system tracking zebrafish movement in 3D for neuroscience research.",
     bullets: ["Hardware and software system to track zebrafish movement in 3D for a neuroscience research program."],
     tags: ["Hardware", "Computer Vision"],

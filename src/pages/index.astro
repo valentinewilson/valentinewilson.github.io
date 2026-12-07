@@ -4,9 +4,9 @@ import ProjectTile from "../components/ProjectTile.astro";
 import { latestProjects } from "../data/projects";
 
 const interests = [
-  "LLM swarm behavior",
-  "Human-AI interaction",
-  "Gradual disempowerment",
+  { emoji: "🐝", label: "LLM swarm behavior" },
+  { emoji: "🤝", label: "Human-AI interaction" },
+  { emoji: "⚖️", label: "Gradual disempowerment" },
 ];
 
 const latest = latestProjects(3);
@@ -15,7 +15,7 @@ const latest = latestProjects(3);
 <Layout title="Home">
   <section>
     <h1 class="text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
-      Hi, I'm Valentine.
+      Hi, I'm Valentine. <span aria-hidden="true">👋</span>
     </h1>
     <p class="mt-3 max-w-2xl text-neutral-600 dark:text-neutral-400">
       Generalist across UXR, data visualization, product management, engineering, and AI research.
@@ -25,13 +25,13 @@ const latest = latestProjects(3);
 
     <div class="mt-8">
       <h2 class="text-xs font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400">
-        Most interested in
+        <span aria-hidden="true">💡</span> Most interested in
       </h2>
       <ul class="mt-3 space-y-2">
         {interests.map((item) => (
           <li class="flex gap-2 text-neutral-700 dark:text-neutral-300">
-            <span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-amber-400" />
-            <span>{item}</span>
+            <span class="w-5 shrink-0 text-center" aria-hidden="true">{item.emoji}</span>
+            <span>{item.label}</span>
           </li>
         ))}
       </ul>
@@ -41,7 +41,7 @@ const latest = latestProjects(3);
   <section class="mt-14">
     <div class="flex items-baseline justify-between gap-4">
       <h2 class="text-xs font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400">
-        Latest projects
+        <span aria-hidden="true">✨</span> Latest projects
       </h2>
       <a href="/projects" class="text-sm font-medium text-neutral-900 hover:underline dark:text-neutral-100">
         All projects →
