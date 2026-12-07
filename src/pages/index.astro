@@ -1,11 +1,15 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import EntryCard from "../components/EntryCard.astro";
+import { latestProjects } from "../data/projects";
 
 const interests = [
   "LLM swarm behavior",
   "Human-AI interaction",
   "Gradual disempowerment",
 ];
+
+const latest = latestProjects(3);
 ---
 
 <Layout title="Home">
@@ -51,6 +55,20 @@ const interests = [
       >
         See my projects
       </a>
+    </div>
+  </section>
+
+  <section class="mt-14">
+    <div class="flex items-baseline justify-between gap-4">
+      <h2 class="text-xs font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400">
+        Latest projects
+      </h2>
+      <a href="/projects" class="text-sm font-medium text-neutral-900 hover:underline dark:text-neutral-100">
+        All projects →
+      </a>
+    </div>
+    <div class="mt-4 space-y-4">
+      {latest.map(({ sortDate, ...project }) => <EntryCard {...project} />)}
     </div>
   </section>
 </Layout>
