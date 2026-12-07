@@ -1,6 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import EntryCard from "../components/EntryCard.astro";
+import ProjectTile from "../components/ProjectTile.astro";
 import { latestProjects } from "../data/projects";
 
 const interests = [
@@ -36,26 +36,6 @@ const latest = latestProjects(3);
         ))}
       </ul>
     </div>
-
-    <p class="mt-8 flex items-center gap-2 text-sm text-neutral-500 dark:text-neutral-400">
-      <span aria-hidden="true">📍</span>
-      Based in Philadelphia, looking for my next role. Open to in-person, remote, and hybrid.
-    </p>
-
-    <div class="mt-6 flex gap-4 text-sm">
-      <a
-        href="/experience"
-        class="rounded-md bg-neutral-900 px-4 py-2 font-medium text-white transition-colors hover:bg-neutral-700 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-300"
-      >
-        See my experience
-      </a>
-      <a
-        href="/projects"
-        class="rounded-md border border-neutral-300 px-4 py-2 font-medium text-neutral-700 transition-colors hover:border-neutral-400 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-neutral-600"
-      >
-        See my projects
-      </a>
-    </div>
   </section>
 
   <section class="mt-14">
@@ -67,8 +47,8 @@ const latest = latestProjects(3);
         All projects →
       </a>
     </div>
-    <div class="mt-4 space-y-4">
-      {latest.map(({ sortDate, ...project }) => <EntryCard {...project} />)}
+    <div class="mt-4 grid gap-4 sm:grid-cols-3">
+      {latest.map((project) => <ProjectTile project={project} />)}
     </div>
   </section>
 </Layout>

@@ -14,7 +14,7 @@ import { aiProjects, dataVizProjects } from "../data/projects";
       AI
     </h2>
     <div class="mt-4 space-y-4">
-      {aiProjects.map(({ sortDate, ...project }) => <EntryCard {...project} />)}
+      {aiProjects.map(({ sortDate, summary, ...project }) => <EntryCard {...project} />)}
     </div>
   </section>
 
@@ -23,7 +23,7 @@ import { aiProjects, dataVizProjects } from "../data/projects";
       Data Visualization
     </h2>
     <div class="mt-4 space-y-4">
-      {dataVizProjects.map(({ sortDate, ...project }) => <EntryCard {...project} />)}
+      {dataVizProjects.map(({ sortDate, summary, ...project }) => <EntryCard {...project} />)}
     </div>
   </section>
 </Layout>

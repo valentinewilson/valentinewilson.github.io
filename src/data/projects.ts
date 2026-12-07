@@ -3,6 +3,8 @@ export interface Project {
   dates: string;
   /** Most recent month of work (YYYY-MM). Drives the "Latest projects" list on the home page. */
   sortDate: string;
+  /** One-line version for the compact tiles on the home page. */
+  summary: string;
   bullets: string[];
   tags?: string[];
   link?: string;
@@ -17,6 +19,7 @@ export const aiProjects: Project[] = [
     name: "Roles and Leadership Among AI Agents",
     dates: "Dec 2026 – Present",
     sortDate: "2026-12",
+    summary: "Do AI agents in the AI Village form stable roles and leaders? Coding 2,600+ agent messages with an organizational-psychology scheme.",
     bullets: [
       "Studying whether agents in the AI Village (64 agents from 8+ model families working together on real-world goals) form stable social roles and leadership hierarchies, and whether these patterns differ by model family.",
       "Adapted act4teams, an organizational-psychology scheme for coding team interaction, into a sentence-level codebook for agent chat, with AI-specific codes and a proposal-and-uptake layer to measure whose ideas other agents act on.",
@@ -29,6 +32,7 @@ export const aiProjects: Project[] = [
     name: "Honest to Each Other, Costly to Customers",
     dates: "Nov 2026",
     sortDate: "2026-11",
+    summary: "448 negotiation games testing whether rival teams of AI agents lie or collude while co-writing a safety standard.",
     bullets: [
       "Studied deception and collusion when rival teams of AI agents co-write a home-battery safety standard, running 448 negotiation games across 8 conditions that varied stakes, monitoring, and rivalry.",
       "Found that pressure made agents consider deception more often but not act on it; outright lies were rare, while quiet hiding and loophole-trading at customers' expense were common. Findings were verified by two independent AI judges plus code-based checks.",
@@ -41,6 +45,7 @@ export const aiProjects: Project[] = [
     name: "The Love Machine",
     dates: "Dec 2018 – Mar 2020",
     sortDate: "2020-03",
+    summary: "AI matchmaking platform that paired 3,000+ Georgia Tech students using a genetic-algorithm model.",
     tags: ["Founder", "AI + Web"],
     bullets: [
       "Founded and built an AI-powered matchmaking platform that paired 3,000+ Georgia Tech students using a genetic-algorithm compatibility model.",
@@ -58,6 +63,7 @@ export const aiProjects: Project[] = [
     name: "Compliment Machine",
     dates: "Jan 2017",
     sortDate: "2017-01",
+    summary: "Award-winning hackathon app that compliments user photos using computer vision and sentiment analysis.",
     bullets: [
       "Web app using Clarifai's vision API and NLTK's sentiment analysis to compliment user photos.",
       "Won \"Best Use of Clarifai API\" and the \"Hack Harassment Award\" at SwampHacks, an early example of designing ML-driven interpersonal software with safeguards against harmful use.",
@@ -73,6 +79,7 @@ export const dataVizProjects: Project[] = [
     name: "A History of Western Typography",
     dates: "May 2020",
     sortDate: "2020-05",
+    summary: "Interactive scrolling visualization of how historical events shaped Western typography.",
     bullets: ["Interactive scrolling visualization examining how historical events shaped the development of typography."],
     tags: ["Data Viz", "JavaScript"],
     link: "https://vawilson.github.io/projects/typography_tree_story/",
@@ -83,6 +90,7 @@ export const dataVizProjects: Project[] = [
     name: "Exploratory Genetic Data Analysis Tool",
     dates: "Jul 2017",
     sortDate: "2017-07",
+    summary: "Tool built with Institut Pasteur to explore gene expression data with PCA, t-SNE, and clustering.",
     bullets: ["Built with Institut Pasteur to explore gene expression data using PCA, t-SNE, Scree Plots, and K-means clustering."],
     tags: ["R", "PCA", "Clustering"],
     link: "https://github.com/vawilson/Exploratory-Genetic-Data-Analysis-Tool",
@@ -92,6 +100,7 @@ export const dataVizProjects: Project[] = [
     name: "3D Detection of Zebrafish Movement",
     dates: "Sep 2015 – Jun 2016",
     sortDate: "2016-06",
+    summary: "Hardware and software system tracking zebrafish movement in 3D for neuroscience research.",
     bullets: ["Hardware and software system to track zebrafish movement in 3D for a neuroscience research program."],
     tags: ["Hardware", "Computer Vision"],
     link: "https://github.com/vawilson/3D-Zebrafish-Detection",
