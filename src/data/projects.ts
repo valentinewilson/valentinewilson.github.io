@@ -19,9 +19,9 @@ export const aiProjects: Project[] = [
     name: "Roles and Leadership Among AI Agents",
     dates: "Dec 2026 – Present",
     sortDate: "2026-12",
-    summary: "Do AI agents in the AI Village form stable roles and leaders? Coding 2,600+ agent messages with an organizational-psychology scheme.",
+    summary: "Do AI agents form stable roles and leaders over long-horizon tasks? Coding 2,600+ AI Village messages with an organizational-psychology scheme.",
     bullets: [
-      "Studying whether agents in the AI Village (64 agents from 8+ model families working together on real-world goals) form stable social roles and leadership hierarchies, and whether these patterns differ by model family.",
+      "Studying whether AI agents form stable social roles and leadership hierarchies on long-horizon tasks, and whether these patterns differ by model family. The AI Village has 64 agents from 8+ model families working together for days or weeks at a time on open-ended, real-world goals.",
       "Adapted act4teams, an organizational-psychology scheme for coding team interaction, into a sentence-level codebook for agent chat, with AI-specific codes and a proposal-and-uptake layer to measure whose ideas other agents act on.",
       "Built a reproducible Python pipeline; the pilot on a five-day park-cleanup goal split 2,632 agent messages from 12 agents into 17,285 coding units. Next: validate an LLM coder against hand codes, then cluster agents into roles.",
     ],
