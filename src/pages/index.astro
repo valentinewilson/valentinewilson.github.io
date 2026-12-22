@@ -1,7 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import ProjectTile from "../components/ProjectTile.astro";
-import { latestProjects } from "../data/projects";
+import { homeProjects } from "../data/projects";
 
 const interests = [
   { emoji: "🐝", label: "LLM multi-agent dynamics" },
@@ -9,7 +9,7 @@ const interests = [
   { emoji: "⚖️", label: "Gradual disempowerment" },
 ];
 
-const latest = latestProjects(3);
+const latest = homeProjects();
 ---
 
 <Layout title="Home">

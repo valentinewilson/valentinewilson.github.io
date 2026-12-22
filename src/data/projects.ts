@@ -125,3 +125,19 @@ export function latestProjects(count = 3): Project[] {
     .sort((a, b) => b.sortDate.localeCompare(a.sortDate))
     .slice(0, count);
 }
+
+/** Projects shown on the home page, in this order (picked by hand, not by date). */
+const HOME_PROJECTS = [
+  "Roles and Leadership Among AI Agents",
+  "Honest to Each Other, Costly to Customers",
+  "The Love Machine",
+];
+
+export function homeProjects(): Project[] {
+  const all = [...aiProjects, ...dataVizProjects];
+  return HOME_PROJECTS.map((name) => {
+    const p = all.find((x) => x.name === name);
+    if (!p) throw new Error(`Home page project not found: ${name}`);
+    return p;
+  });
+}
