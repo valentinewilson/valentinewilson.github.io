@@ -14,14 +14,7 @@ const latest = latestProjects(3);
 
 <Layout title="Home">
   <section>
-    <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-7">
-      <img
-        src="/headshot.jpg"
-        alt="Valentine Wilson"
-        width="480"
-        height="480"
-        class="h-28 w-28 shrink-0 rounded-full object-cover ring-1 ring-neutral-200 sm:h-36 sm:w-36 dark:ring-neutral-800"
-      />
+    <div class="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
       <div>
         <h1 class="text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
           Hi, I'm Valentine. <span aria-hidden="true">👋</span>
@@ -31,20 +24,27 @@ const latest = latestProjects(3);
           Started at 17 annotating ML datasets, went on to found a startup and scale products and
           teams over 7+ years.
         </p>
+        <div class="mt-5">
+          <h2 class="text-xs font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400">
+            <span aria-hidden="true">💡</span> Most interested in
+          </h2>
+          <ul class="mt-2 space-y-1.5">
+            {interests.map((item) => (
+              <li class="flex gap-2 text-neutral-700 dark:text-neutral-300">
+                <span class="w-5 shrink-0 text-center" aria-hidden="true">{item.emoji}</span>
+                <span>{item.label}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
-    </div>
-    <div class="mt-5">
-      <h2 class="text-xs font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400">
-        <span aria-hidden="true">💡</span> Most interested in
-      </h2>
-      <ul class="mt-2 space-y-1.5">
-        {interests.map((item) => (
-          <li class="flex gap-2 text-neutral-700 dark:text-neutral-300">
-            <span class="w-5 shrink-0 text-center" aria-hidden="true">{item.emoji}</span>
-            <span>{item.label}</span>
-          </li>
-        ))}
-      </ul>
+      <img
+        src="/headshot.jpg"
+        alt="Valentine Wilson"
+        width="480"
+        height="600"
+        class="w-40 shrink-0 rounded-2xl object-cover ring-1 ring-neutral-200 sm:w-48 dark:ring-neutral-800"
+      />
     </div>
   </section>
 

@@ -29,7 +29,8 @@ export const aiProjects: Project[] = [
       "Built a reproducible Python pipeline; the pilot on a five-day park-cleanup goal split 2,632 agent messages from 12 agents into 17,285 coding units. Next: validate an LLM coder against hand codes, then cluster agents into roles.",
     ],
     tags: ["AI Village Data Scout", "Python", "Multi-Agent", "Organizational Psychology"],
-    noLinkLabel: "In progress",
+    link: "/ai-village-roles.pdf",
+    linkLabel: "Read the findings (PDF)",
   },
   {
     name: "Honest to Each Other, Costly to Customers",

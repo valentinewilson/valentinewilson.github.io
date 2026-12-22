@@ -8,7 +8,7 @@ interface Props {
 const { project } = Astro.props;
 const { name, emoji, dates, summary, tags = [], link, noLinkLabel } = project;
 
-const isExternal = (href: string) => /^https?:\/\//.test(href);
+const isExternal = (href: string) => /^https?:\/\/|\.pdf$/.test(href); // PDFs open in a new tab too
 const Tag = link ? "a" : "div";
 const linkProps = link
   ? { href: link, ...(isExternal(link) ? { target: "_blank", rel: "noopener noreferrer" } : {}) }
